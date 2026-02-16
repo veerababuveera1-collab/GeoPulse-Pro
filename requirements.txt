@@ -1,0 +1,14 @@
+# Web Framework
+streamlit
+
+# Mapping & Geospatial
+folium
+streamlit-folium
+
+# Data Analysis & Visualization
+pandas
+numpy
+plotly
+
+# Utility
+datetime
